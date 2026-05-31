@@ -5,7 +5,7 @@ class GestionnaireTaches:
 
     def __init__(self):
         self.taches = [] # constructeur, appelé lors de la création d'une nouvelle instance de GestionnaireTaches. self est l'objet lui-même, taches est une liste qui stocke les tâches du gestionnaire. Chaque instance de GestionnaireTaches aura sa propre liste de tâches.
-        print("NOUVEAU Gestionnaire créé")
+        #print("NOUVEAU Gestionnaire créé")
     
     def sauvegarder_taches(self):
         with open("taches.json", "w", encoding = "utf-8") as fichier:

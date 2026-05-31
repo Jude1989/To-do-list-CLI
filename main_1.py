@@ -27,12 +27,11 @@ while True:
         continue
 
     morceaux = commande.split()
-    print(morceaux)
+
     action = morceaux[0].lower()
 
     arguments = morceaux[1:]
-    print(arguments)
-    print(" ".join(arguments[1:]))
+    
     # ===== AJOUT =====
 
     if action == "add":

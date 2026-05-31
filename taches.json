@@ -2,36 +2,36 @@
     {
         "titre": "faire la vaisselle",
         "terminee": true,
-        "priorite": "Moyenne",
-        "date_echeance": null,
+        "priorite": "Haute",
+        "date_echeance": "20260909",
         "description": "Oui, il faut faire la vaisselle pour gagner du temps, n'est-ce pas ?"
     },
     {
         "titre": "faire dodo",
         "terminee": true,
         "priorite": "Moyenne",
-        "date_echeance": "20260909 , 123, ttt",
-        "description": ""
+        "date_echeance": "20260909",
+        "description": "ok,pas de soucis"
     },
     {
         "titre": "alexandre est un grand garcon",
-        "terminee": false,
+        "terminee": true,
         "priorite": "Moyenne",
         "date_echeance": "20260909",
         "description": "c'est vrai , yes , il est grand"
     },
     {
         "titre": "victoria est un petit chat",
-        "terminee": false,
+        "terminee": true,
         "priorite": "Moyenne",
         "date_echeance": null,
-        "description": ""
+        "description": "Je t'aime"
     },
     {
-        "titre": " et elle aime bien les petits chats",
-        "terminee": false,
+        "titre": "football",
+        "terminee": true,
         "priorite": "Moyenne",
         "date_echeance": null,
-        "description": ""
+        "description": "On va où, Maman?"
     }
 ]
